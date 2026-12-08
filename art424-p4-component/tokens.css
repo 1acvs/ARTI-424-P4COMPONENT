@@ -1,0 +1,101 @@
+
+
+:root {
+  /*Primary (blue)  */
+  --surface-subtle:  #c0d7f9;
+  --surface-lighter: #a2c3f7;
+  --surface-default: #5d97f1;
+  --surface-darker:  #2659a8;
+  --border-subtle:   #c0d7f9;
+  --border-lighter:  #a2c3f7;
+  --border-default-primary: #5d97f1;
+  --border-darker:   #2659a8;
+  --text-label:      #3072d8;
+
+  /* Error (red) */
+  --error-surface-subtle:  #deb1b0;
+  --error-surface-lighter: #b95554;
+  --error-surface-default: #960200;
+  --error-surface-darker:  #6b0100;
+  --error-text-label:      #890200;
+
+  /*Success (green) */
+  --success-surface-subtle:  #b4e6d1;
+  --success-surface-lighter: #5ec89b;
+  --success-surface-default: #0ead69;
+  --success-surface-darker:  #06492c;
+  --success-text-label:      #0d9d60;
+
+  /*  Greyscale  */
+  --grey-surface-subtle:   #fcfbf6;
+  --grey-surface-default:  #f7f4e9;
+  --grey-surface-disabled: #aeaba1;
+  --grey-text-title:       #67655f;
+  --grey-text-body:        #87857d;
+  --grey-text-subtitle:    #aeaba1;
+  --grey-text-caption:     #dfdbcf;
+  --grey-text-negative:    #fefefc;
+  --grey-text-disabled:    #f7f4e9;
+  --grey-border-default:   #ffffff;
+
+  /* colors on other component= */
+  --black:          #292f36;
+  --greyscale-50:   #fefefc;
+  --greyscale-200:  #faf9f2;
+  --greyscale-500:  #f5f1e3;
+  --greyscale-600:  #dfdbcf;
+  --greyscale-700:  #aeaba1;
+  --blue-100:       #dbedff;
+  --blue-800:       #1d4582;
+  --blue-900:       #3a526b;
+  --blue-50:        #ebf2fd;
+  --red-50:         #f5e6e6;
+  --red-400:        #ab3533;
+  --red-500:        #960200;
+  --green-50:       #e7f7f0;
+  --green-200:      #90d9ba;
+  --green-500:      #0ead69;
+  --green-700:      #0a7b4b;
+  --green-900:      #06492c;
+
+
+  /*  Spacing  */
+  --spacing-2xs: 4px;
+  --spacing-xs:  8px;
+  --spacing-sm:  12px;
+  --spacing-md:  16px;
+  --spacing-lg:  24px;
+  --spacing-xl:  32px;
+  --spacing-2xl: 48px;
+ 
+  /*Radius */
+  --radius-sm:   8px;
+  --radius-md:   16px;
+  --radius-lg:   28px;
+  --radius-full: 999px;
+
+  /*  Elevation  */
+  --elevation-card-hover: 0 12px 32px rgba(31, 18, 13, 0.12);
+
+  /* Typography */
+  --font-sans:    "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semibold: 600;
+  --fw-bold:    700;
+
+  --fs-h1:       61px;
+  --fs-h2:       47px;
+  --fs-h3:       36px;
+  --fs-h4:       27px;
+  --fs-h5:       24px;
+  --fs-body:     16px;
+  --fs-subtitle: 14px;
+  --fs-caption:  12px;
+  --fs-footnote: 11px;
+
+  --lh-base: 1.5;
+  --tracking-footnote: 0.44px;
+}
